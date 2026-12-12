@@ -1,0 +1,6 @@
+{
+  "name": "Meridian GeoSales",
+  "description": "Geospatial retail sales mapping and market expansion analytics for identifying high-demand, low-presence territories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
